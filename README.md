@@ -53,3 +53,8 @@ To make weather information more accessible through AI-powered insights and natu
 Developed as a Software Development Practices project.
 
 **Project:** Mausam – Weather Intelligence & Voice AI Platform
+## 📱 Download Android App
+
+Download and install the Mausam Android application.
+
+[⬇️ Download Mausam APK](PASTE_YOUR_GITHUB_APK_LINK_HERE)
