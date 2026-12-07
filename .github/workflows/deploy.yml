@@ -27,7 +27,8 @@ jobs:
         uses: actions/configure-pages@v5
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
-        with:
+  with:
+    path: .
   path: ./Mausam-GitHub-Pages-Deploy
       - name: Deploy
         id: deployment
